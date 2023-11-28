@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{48CA150C-FC57-4DFD-9394-13AE9C4498C1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{97544AE0-77BF-46B5-A235-27BF3221D52F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "common", "common", "{785C8D08-F933-415A-A043-75AF6BAAEE89}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		.gitignore = .gitignore
+		Directory.Build.props = Directory.Build.props
+		Directory.Packages.props = Directory.Packages.props
+		LICENSE = LICENSE
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Itselves.Analysers.Renamer", "src\Itselves.Analysers.Renamer\Itselves.Analysers.Renamer.csproj", "{09105EE2-B5CA-452A-99B7-3A387A788DDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Itselves.Analysers.Renamer.Tests", "tests\Itselves.Analysers.Renamer.Tests\Itselves.Analysers.Renamer.Tests.csproj", "{59D39DC0-0CCA-42FC-9763-3C4B816B3BC1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{09105EE2-B5CA-452A-99B7-3A387A788DDA} = {48CA150C-FC57-4DFD-9394-13AE9C4498C1}
+		{59D39DC0-0CCA-42FC-9763-3C4B816B3BC1} = {97544AE0-77BF-46B5-A235-27BF3221D52F}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{09105EE2-B5CA-452A-99B7-3A387A788DDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09105EE2-B5CA-452A-99B7-3A387A788DDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09105EE2-B5CA-452A-99B7-3A387A788DDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09105EE2-B5CA-452A-99B7-3A387A788DDA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59D39DC0-0CCA-42FC-9763-3C4B816B3BC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59D39DC0-0CCA-42FC-9763-3C4B816B3BC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59D39DC0-0CCA-42FC-9763-3C4B816B3BC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59D39DC0-0CCA-42FC-9763-3C4B816B3BC1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
