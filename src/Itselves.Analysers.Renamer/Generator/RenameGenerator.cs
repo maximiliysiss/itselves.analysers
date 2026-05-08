@@ -9,6 +9,12 @@ using Microsoft.CodeAnalysis.Text;
 
 namespace Itselves.Analysers.Renamer.Generator;
 
+/// <summary>
+/// Generates method and property aliases for members annotated with <see cref="Attributes.RenameAttribute"/>.
+/// </summary>
+/// <remarks>
+/// The generator emits aliases into the annotated member's containing partial type.
+/// </remarks>
 [Generator]
 public sealed class RenameGenerator : ISourceGenerator
 {
@@ -19,9 +25,11 @@ public sealed class RenameGenerator : ISourceGenerator
         SymbolDisplayMiscellaneousOptions.EscapeKeywordIdentifiers |
         SymbolDisplayMiscellaneousOptions.UseSpecialTypes);
 
+    /// <inheritdoc />
     public void Initialize(GeneratorInitializationContext context)
         => context.RegisterForSyntaxNotifications(() => new RenameComponentReceiver());
 
+    /// <inheritdoc />
     public void Execute(GeneratorExecutionContext context)
     {
         if (context.SyntaxReceiver is not RenameComponentReceiver receiver)
