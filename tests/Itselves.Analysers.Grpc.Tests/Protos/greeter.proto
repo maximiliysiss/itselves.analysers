@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option csharp_namespace = "Itselves.Analysers.Grpc.Tests.Protos";
+
+package itselves.tests;
+
+// Test service covering every gRPC call kind.
+service Greeter {
+  // Unary call.
+  rpc SayHello (HelloRequest) returns (HelloReply);
+  // Server streaming call.
+  rpc StreamGreetings (HelloRequest) returns (stream HelloReply);
+  // Client streaming call.
+  rpc CollectNames (stream HelloRequest) returns (HelloReply);
+  // Duplex streaming call.
+  rpc Chat (stream HelloRequest) returns (stream HelloReply);
+}
+
+message HelloRequest {
+  string name = 1;
+  int32 count = 2;
+}
+
+message HelloReply {
+  string message = 1;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option csharp_namespace = "Itselves.Analysers.Grpc.Tests.Protos.Internal";
+
+package itselves.tests.internal;
+
+// Service generated with internal accessibility.
+service Calculator {
+  rpc Add (AddRequest) returns (AddReply);
+}
+
+message AddRequest {
+  int32 left = 1;
+  int32 right = 2;
+}
+
+message AddReply {
+  int32 result = 1;
+}
